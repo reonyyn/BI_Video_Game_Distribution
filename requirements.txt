@@ -1,0 +1,16 @@
+# Data processing
+pandas
+numpy
+
+# Database connection
+SQLAlchemy
+psycopg2-binary
+
+# Environment configuration
+python-dotenv
+
+# HTTP requests for Steam Store API
+requests
+
+# Data validation and testing
+pytest
